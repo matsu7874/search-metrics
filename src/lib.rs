@@ -1,2 +1,9 @@
 mod bpref;
+mod e_measure;
+mod f_measure;
+mod map;
+mod mrr;
 mod ndcg;
+mod precision;
+mod precision_at_k;
+mod recall;
